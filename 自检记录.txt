@@ -1,0 +1,39 @@
+整改版站点 · 自检记录（2026-11-21）
+============================================================
+依据：第 2 次评估（90 分）「尚未核验 / 改进建议」四条
+线上地址（不变）：https://jack-sparrow82.github.io/manbo/
+
+一、目录结构与资源
+  assets/hero/1510.webp        assets/characters/ 54 张
+  assets/aeons/ 14 张          assets/paths/ 10 张
+  assets/favicon.ico           7 个 HTML 中已无图片兼容层 / FLAT 映射
+  文件名无中文、无空格、无 (1)~(10) 编号后缀
+  相对路径引用 89 个，缺失 0；file:// 0 次；根绝对路径 0 次
+
+二、静态化（抓取环境不执行 JS 也能读到全部内容）
+  7 个 HTML 静态 <img> 引用合计 177 处（index 11 / cosmos 1 / aeons 25 /
+  worlds 32 / factions 52 / characters 55 / glossary 1）
+  唯一图片文件 79 个，浏览器逐一加载 79/79 成功，失败 0
+  星神、命途、航图、势力、人物、术语卡片全部写回静态 HTML
+  交互复检：人物筛选 54 -> 6 -> 54；势力筛选 20 -> 1；人物弹窗显示「三月七」
+
+三、静态文字（每页新增原创「本章速览」导读）
+  页面          整改前   整改后
+  index.html      1417     1763
+  cosmos.html     1039     1298
+  aeons.html       842     1749
+  worlds.html      527     1795
+  factions.html    652     2954
+  characters.html  513     1823
+  glossary.html    488     1733
+
+四、响应式与截图
+  断点 1080 / 860 / 560px，390px 手机端无横向溢出
+  截图 7 张（本地规范结构静态服务），其中「开拓航图」「术语辞典」已嵌入报告附录 A.5
+
+五、上传后必须复核（在浏览器直接打开，应全部 200）
+  https://jack-sparrow82.github.io/manbo/assets/hero/1510.webp
+  https://jack-sparrow82.github.io/manbo/assets/aeons/abundance.webp
+  https://jack-sparrow82.github.io/manbo/assets/paths/Abundance.webp
+  https://jack-sparrow82.github.io/manbo/assets/characters/1001.webp
+  开发者工具 Network 面板过滤 Img，确认无 404 后再提交第 3 次
